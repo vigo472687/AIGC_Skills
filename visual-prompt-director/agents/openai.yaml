@@ -1,4 +1,4 @@
 interface:
   display_name: "智能视觉提示词导演"
-  short_description: "用自然语言改写生图提示词，按画面需要细化表情、光影和构图"
-  default_prompt: "用 $visual-prompt-director 把我的想法改写成可直接用于生图的四段式提示词。"
+  short_description: "一个入口改写文生图和视频提示词，按需设计表演、运镜、时间轴与声音"
+  default_prompt: "用 $visual-prompt-director 把我的想法改写为图片或视频提示词，按我的描述自动选择格式。"

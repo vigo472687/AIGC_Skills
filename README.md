@@ -18,13 +18,14 @@
 
 ### 02 · 智能视觉提示词导演 · `visual-prompt-director`
 
-把一句想法改写成生图提示词。比如，怎样让人看出她在笑，也在忍着眼泪？
+同一句“女孩强忍泪水，笑着告别”，写成一张图和一段视频，眼神该怎么处理？这个技能能写文生图、文生视频和图生视频提示词。
 
 | 原始想法 | 改写示例（节选） |
 | --- | --- |
 | 女孩强忍泪水，笑着告别。 | 她看向画外右侧，嘴角轻轻扬起。下眼睑托着一线泪光，目光仍停在对方脸上。 |
+| 让这张图动起来，6 秒，最后才移开视线。 | 前 2 秒保持浅笑，第 2 到 5 秒轻轻吸气，最后 1 秒垂下视线。镜头固定，只留风声。 |
 
-[完整示例](visual-prompt-director/README.md) · [下载技能](downloads/visual-prompt-director.zip)
+[图像与视频教程](visual-prompt-director/README.md) · [19 秒通勤提示词](visual-prompt-director/examples/morning.txt) · [下载技能](downloads/visual-prompt-director.zip)
 
 ## 第一次用 Skill
 

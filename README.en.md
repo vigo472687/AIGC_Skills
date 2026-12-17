@@ -18,13 +18,14 @@ How do you connect oil shale, a lychee and a sesame ball in a 20-second film? Pl
 
 ### 02 · Visual Prompt Director · `visual-prompt-director`
 
-Turn an idea into an image prompt. How do you show someone smiling while holding back tears?
+A girl smiles goodbye while holding back tears. How does her gaze change when a still becomes a six-second shot? Use one skill for image, text-to-video and image-to-video prompts.
 
 | Original idea | Sample rewrite (excerpt) |
 | --- | --- |
 | A girl holds back tears as she smiles goodbye. | She looks at someone off frame to the right. The corners of her mouth lift slightly. A thin line of tears rests on her lower lids as she holds their gaze. |
+| Animate this image for six seconds. She looks away only at the end. | Hold the smile for two seconds. She draws a small breath over the next three, then lowers her gaze in the final second. Locked camera, wind only. |
 
-[Full example](visual-prompt-director/README.en.md) · [Download skill](downloads/visual-prompt-director.zip)
+[Image and video guide](visual-prompt-director/README.en.md) · [19-second commute prompt (Chinese)](visual-prompt-director/examples/morning.txt) · [Download skill](downloads/visual-prompt-director.zip)
 
 ## New to skills?
 
