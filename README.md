@@ -4,7 +4,7 @@
 
 我是 [Vigo](https://github.com/vigo472687)。这里存放我从实际 AIGC 作品里整理出来的创作技能。每完成一个案例，我会把最有用的取舍、提示词和能重复使用的脚本留下来，让你能换个题材，做出自己的版本。
 
-[![《茂名的圆弧》片尾，贵妃手持荔枝，城名落在金色日轮上](city-arc-film/media/maoming.jpg)](city-arc-film/README.md)
+[![《茂名的圆弧》第 17 镜，带着露珠的高州鲜荔](showcase/maoming/lychee.jpg)](city-arc-film/README.md)
 
 ## 案例目录
 

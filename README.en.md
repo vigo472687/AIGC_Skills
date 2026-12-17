@@ -4,7 +4,7 @@
 
 I’m [Vigo](https://github.com/vigo472687). This is where I share the skills behind my AI-assisted creative projects. Each case pairs a finished piece with the choices, prompts and scripts that helped me make it. Pick a technique, change the subject and make it your own.
 
-[![The closing frame of The Arc of Maoming, with a lychee in hand and the city name against a golden sun](city-arc-film/media/maoming.jpg)](city-arc-film/README.en.md)
+[![Dew on freshly peeled Gaozhou lychees in shot 17 of The Arc of Maoming](showcase/maoming/lychee.jpg)](city-arc-film/README.en.md)
 
 ## Projects
 
