@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+.arc-env/
+.env
+.env.*
+/city-arc-film/build/
+/city-arc-film/output/

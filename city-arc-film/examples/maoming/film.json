@@ -1,0 +1,72 @@
+{
+  "city": "茂名",
+  "fps": 30,
+  "frames": 180,
+  "music": null,
+  "reveal": {
+    "after": 36,
+    "zh": "茂名",
+    "en": "MAOMING",
+    "seal": "千年荔乡",
+    "pos": [
+      0.385,
+      0.5
+    ],
+    "tone": "dark"
+  },
+  "shots": [
+    {
+      "frames": 45,
+      "file": "01.jpg",
+      "zh": "昔日矿坑",
+      "en": "The former pit",
+      "pos": [
+        0.5,
+        0.21
+      ],
+      "tone": "auto",
+      "motion": "hold",
+      "direction": "从高处望向昔日矿坑，两侧阶地环抱坑底。下一镜沿着同一山脊切到湖面。 / Look down into the pit. Follow its terraces to the bottom and lock the ridgeline for the next cut.",
+      "fact": "https://www.maoming.gov.cn/zt/mmjxzlzgc/jcmm/content/post_113495.html",
+      "source": "Vigo · 茂名的圆弧 / The Arc of Maoming · 04",
+      "rights": "本地试做 / Local practice",
+      "ai": "AI 场景复原 / AI reconstruction"
+    },
+    {
+      "frames": 45,
+      "file": "02.jpg",
+      "zh": "今日好心湖",
+      "en": "Haoxin Lake today",
+      "pos": [
+        0.5,
+        0.21
+      ],
+      "tone": "auto",
+      "motion": "hold",
+      "direction": "从同一构图进入好心湖，山脊不动，矿壁变为绿岸，水面由中间向下展开。 / Match the ridge. The walls turn into green banks and the water opens toward the viewer.",
+      "fact": "https://www.maoming.gov.cn/zwgk/zwzl/lvmmstjs/wmdxd/content/post_1232529.html",
+      "source": "Vigo · 茂名的圆弧 / The Arc of Maoming · 05",
+      "rights": "本地试做 / Local practice",
+      "ai": "AI 场景复原 / AI reconstruction"
+    },
+    {
+      "frames": 90,
+      "file": "03.jpg",
+      "zh": "一骑红尘妃子笑\n无人知是荔枝来",
+      "en": "A rider stirs red dust. The imperial consort smiles.\nWho would guess he brings her lychees?",
+      "pos": [
+        0.385,
+        0.1
+      ],
+      "tone": "light",
+      "motion": "hold",
+      "direction": "贵妃在右，城名落在左侧金日上。 / Portrait on the right. City name inside the gold sun.",
+      "fact": "https://www.mm111.net/mmwb/2024-08/01/content_991431986.html",
+      "source": "Vigo · 茂名的圆弧 / The Arc of Maoming · 39",
+      "rights": "本地试做 / Local practice",
+      "ai": "AI 辅助绘画 / AI-assisted illustration",
+      "credit": "唐·杜牧《过华清宫绝句三首·其一》",
+      "max_width": 0.68
+    }
+  ]
+}

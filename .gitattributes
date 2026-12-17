@@ -1,0 +1,7 @@
+*.mp4 binary
+*.jpg binary
+*.zip binary
+*.csv text eol=lf
+*.srt text eol=lf
+*.py text eol=lf
+*.md text eol=lf

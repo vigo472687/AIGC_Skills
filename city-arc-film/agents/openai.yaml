@@ -1,0 +1,4 @@
+interface:
+  display_name: "城市圆弧短片 · City Arc Film"
+  short_description: "用自然轮廓串联城市故事 · Match local silhouettes in a short film"
+  default_prompt: "用 $city-arc-film 做三张城市圆弧分镜。Use $city-arc-film to match three city scenes by their silhouette."
