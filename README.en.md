@@ -8,9 +8,10 @@ I’m [Vigo](https://github.com/vigo472687). This is where I share the skills be
 
 ## Projects
 
-| Film | What you can try | Explore |
+| Project | What you can try | Explore |
 | --- | --- | --- |
 | 01 · The Arc of Maoming | Match the silhouettes of a city’s past, its food and a painted finale in a 20-second film. | [Illustrated guide](city-arc-film/README.en.md) · [Download skill](downloads/city-arc-film.zip) · [Watch the film](city-arc-film/README.en.md#film) |
+| 02 · Visual Prompt Director | Turn a scene idea into an image prompt with precise cues for gaze, gesture and composition. | [Examples](visual-prompt-director/README.en.md) · [Download skill](downloads/visual-prompt-director.zip) |
 
 ## New to skills?
 

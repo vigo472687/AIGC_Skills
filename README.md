@@ -11,6 +11,7 @@
 | 作品 | 可以学到什么 | 从这里开始 |
 | --- | --- | --- |
 | 01 · 《茂名的圆弧》 | 用同一条轮廓把城市今昔、地方风味和一幅壁画剪成 20 秒的短片 | [图文教程](city-arc-film/README.md) · [下载技能](downloads/city-arc-film.zip) · [看成片](city-arc-film/README.md#film) |
+| 02 · 智能视觉提示词导演 | 把一句话改写成生图提示词，按需细化眼神、动作与构图 | [使用示例](visual-prompt-director/README.md) · [下载技能](downloads/visual-prompt-director.zip) |
 
 ## 第一次用 Skill
 
