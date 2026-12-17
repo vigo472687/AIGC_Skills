@@ -2,25 +2,41 @@
 
 [中文](README.md) · **English**
 
-I’m [Vigo](https://github.com/vigo472687). This is where I share the skills behind my AI-assisted creative projects. Each case pairs a finished piece with the choices, prompts and scripts that helped me make it. Pick a technique, change the subject and make it your own.
-
-[![Dew on freshly peeled Gaozhou lychees in shot 17 of The Arc of Maoming](showcase/maoming/lychee.jpg)](city-arc-film/README.en.md)
+I’m [Vigo](https://github.com/vigo472687). These are the AI skills I use in my creative work. Pick a project and try it with your own ideas and materials.
 
 ## Projects
 
-| Project | What you can try | Explore |
-| --- | --- | --- |
-| 01 · The Arc of Maoming | Match the silhouettes of a city’s past, its food and a painted finale in a 20-second film. | [Illustrated guide](city-arc-film/README.en.md) · [Download skill](downloads/city-arc-film.zip) · [Watch the film](city-arc-film/README.en.md#film) |
-| 02 · Visual Prompt Director | Turn a scene idea into an image prompt with precise cues for gaze, gesture and composition. | [Examples](visual-prompt-director/README.en.md) · [Download skill](downloads/visual-prompt-director.zip) |
+### 01 · The Arc of Maoming · `city-arc-film`
+
+[<img src="showcase/maoming/lychee.jpg" width="420" alt="Dew on a peeled Gaozhou lychee in shot 17 of The Arc of Maoming">](city-arc-film/README.en.md#film)
+
+*Shot 17 · Gaozhou lychees. Notice the curve along the top of the peeled fruit.*
+
+How do you connect oil shale, a lychee and a sesame ball in a 20-second film? Place their curves in roughly the same spot in each frame so the viewer’s eye can follow the shape across cuts.
+
+[Illustrated guide](city-arc-film/README.en.md) · [Watch the film](city-arc-film/README.en.md#film) · [Download skill](downloads/city-arc-film.zip)
+
+### 02 · Visual Prompt Director · `visual-prompt-director`
+
+Turn an idea into an image prompt. How do you show someone smiling while holding back tears?
+
+| Original idea | Sample rewrite (excerpt) |
+| --- | --- |
+| A girl holds back tears as she smiles goodbye. | She looks at someone off frame to the right. The corners of her mouth lift slightly. A thin line of tears rests on her lower lids as she holds their gaze. |
+
+[Full example](visual-prompt-director/README.en.md) · [Download skill](downloads/visual-prompt-director.zip)
 
 ## New to skills?
 
-A skill gives an AI assistant a repeatable way to approach a task. For the city film, it helps the assistant spot contours that will line up across cuts, then plan the timing and titles.
+A skill gives an AI assistant a reusable set of instructions. Tell the assistant what you want to make and it will apply those instructions to your material.
 
-1. Pick a project above and look at its guide and finished piece.
-2. Download the skill and extract the folder. In Codex, open the workspace containing the folder and ask it to install the local skill.
-3. Start a new chat. Name the skill and describe the result you want. Try a few storyboard frames before committing to a full sequence.
+1. **Choose a skill.** Check the guide for the expected output and any materials or tools you’ll need. The short name in code next to each title is the skill name.
+2. **Install it.** Download and unzip the package. Keep the folder containing `SKILL.md` intact. In Codex, open the workspace containing that folder and ask, “Please install the skill in this folder.”
+3. **Describe your goal.** Start a new chat and attach any relevant files. Try “Use $skill-name to make … from these materials. Keep … and deliver it as …” Replace “skill-name” with the name above.
+4. **Refine the result.** In the same chat, say what to keep and what to change. To try another subject, swap in your own material and goal.
 
-> Use $city-arc-film to storyboard The Arc of Lisbon. Show me three frames that match a tiled rooftop, the edge of a custard tart and a sunset over the river.
+**Example using Visual Prompt Director**
 
-The photographs, music and likenesses in each piece have their own sources. Bring material you have permission to use. Each case identifies the parts made with AI and the parts drawn from photography.
+> Use $visual-prompt-director to write an image prompt in English about a girl waiting for someone at a train station on a rainy night. Keep the warm platform lighting and stay under 75 words.
+
+Then try “Change only her gaze to show how long she’s been waiting. Keep everything else the same.”
