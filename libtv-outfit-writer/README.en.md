@@ -1,6 +1,10 @@
-# Outfit Film Director · Before We Meet
+# Outfit Film Director
 
-[中文](README.md) · **English**　｜　[Download the bilingual skill](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/downloads/libtv-outfit-writer.zip) · [Watch the film](#film) · [All projects](https://github.com/vigo472687/AIGC_Skills/blob/main/README.en.md)
+[中文](README.md) · **English**　｜　[Download the bilingual skill](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/downloads/libtv-outfit-writer.zip) · [Before We Meet](#film) · [Five Days, Five Looks](examples/five-days.en.md#film) · [All projects](https://github.com/vigo472687/AIGC_Skills/blob/main/README.en.md)
+
+**Start with what you have.** If you have photos, follow *Before We Meet* below, from flat lays to a first take. If you already have a cut, jump to [*Five Days, Five Looks*](examples/five-days.en.md) for a 30-second edit with 15 shots and timed captions.
+
+## A · Before We Meet
 
 **She pulls her cardigan up, then lets it slip right back down. Why?**
 
@@ -20,11 +24,13 @@ Start with one outfit photo for a flat lay or a storyboard. Add a model referenc
 
 [Read the storyboard and video prompt](examples/cardigan.en.md) · [Skill instructions](SKILL.md)
 
+<a id="install"></a>
+
 **Install**　[Download the ZIP](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/downloads/libtv-outfit-writer.zip) and keep the extracted `libtv-outfit-writer` folder intact. In Codex, open the workspace containing that folder and ask the assistant to install the skill from it. Start a new conversation and paste the request above. You can also ask for installation from the repository.
 
 > Please install libtv-outfit-writer from <https://github.com/vigo472687/AIGC_Skills/tree/main/libtv-outfit-writer>.
 
-Writing takes no LibTV account. Image creation needs an available image tool. Production and editing need access to the chosen platform and its supported features. The package contains no platform plug-in, account, credits, private reference photos or full-length video. The workflow references are in Chinese. You can work with the assistant in English.
+Writing takes no LibTV account. Image creation needs an available image tool. Video generation needs access to the chosen platform. Existing footage can be edited with an authorized local or connected editor. The package contains no platform plug-in, account, credits, private reference photos or full-length video. The workflow references are in Chinese. You can work with the assistant in English.
 
 ## Follow the five looks
 
@@ -97,11 +103,23 @@ The first look runs 7.875 seconds. Each of the other four six-second clips occup
 
 Curtain patches and captions were baked into copies of the clips before the final assembly, mix and export in LibTV. An SRT file cannot change that lettering. The original production did not verify a camera lock in the director workbench. Check it separately on new projects. A LibTV-only request stays within the platform’s available editing features.
 
+## B · Five Days, Five Looks
+
+[![Thursday’s three shots. She hears about the extra guests, moves the bag, then walks on.](media/week-thursday.jpg)](examples/five-days.en.md)
+
+*Thursday, frames 460, 510 and 548. She wants to look relaxed. Her hands tell a different story.*
+
+> Use $libtv-outfit-writer on my existing 30-second film. Keep the soundtrack. Show each outfit, come closer for a gesture, then go wide again for her private thought. Let the words wait until we see what her hands are doing.
+
+The close shot starts at 19.958 seconds. Her caption comes in at 20.208. At 21.875 we’re back to her stride and “I’ll make it look easy.” See how to move a caption without shifting the next shot.
+
+[Full editing guide](examples/five-days.en.md) · [Watch the 30-second film](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/showcase/five-days/five-days.mp4) · [15-shot contact sheet](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/showcase/five-days/all-shots.jpg) · [English SRT](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/showcase/five-days/five-days.en.srt) · [Timing exercise](examples/five-days.en.md#timing)
+
 ## Try another story or check the timing locally
 
 > Make it a morning commute. Keep the curtain entrances and exits. Replace the mirror check with a glance at her watch. Let the cuff slide back on the first look and a bag strap lift the lapel on the second. Two storyboards only.
 
-To try the timing tool, ask “Use $libtv-outfit-writer to run the included example and show me the four cuts and captions.” Or run this from the skill folder with Python 3.9 or later. No extra packages are needed.
+To try the timing tool, ask “Use $libtv-outfit-writer to run the Before We Meet example and show me the four cuts and captions.” Or run this from the skill folder with Python 3.9 or later. No extra packages are needed.
 
 ```sh
 python3 scripts/timeline.py examples/before-we-meet.json --out review-01

@@ -1,6 +1,10 @@
-# 情境式穿搭短片导演 · 《见到他之前》
+# 情境式穿搭短片导演
 
-**中文** · [English](README.en.md)　｜　[下载双语技能包](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/downloads/libtv-outfit-writer.zip) · [看完整成片](#film) · [案例目录](https://github.com/vigo472687/AIGC_Skills)
+**中文** · [English](README.en.md)　｜　[下载双语技能包](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/downloads/libtv-outfit-writer.zip) · [《见到他之前》](#film) · [《一周五种我》](examples/five-days.md#film) · [案例目录](https://github.com/vigo472687/AIGC_Skills)
+
+**按手头的素材选案例。** 只有照片，跟着《见到他之前》从平铺图做到第一套样片。已经有视频，直接看[《一周五种我》](examples/five-days.md)，给 30 秒影片里的 15 个镜头重新卡点，再配上内心字幕。
+
+## 案例一 · 《见到他之前》
 
 **她把开衫往上拢了拢，又放下了。为什么？**
 
@@ -20,11 +24,13 @@
 
 [看完整分镜和可复制的生成词](examples/cardigan.md)　·　[查看技能正文](SKILL.md)
 
+<a id="install"></a>
+
 **安装**　[下载 ZIP](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/downloads/libtv-outfit-writer.zip)，解压后保留整个 `libtv-outfit-writer` 文件夹。在 Codex 打开包含它的工作区，让助手安装该文件夹里的 Skill。安装后新开对话，粘贴上面的请求。也可以明确要求从仓库安装。
 
 > 请从 <https://github.com/vigo472687/AIGC_Skills/tree/main/libtv-outfit-writer> 安装 libtv-outfit-writer 技能。
 
-写剧本不需要 LibTV。制图要有可用的图像工具。实际拍摄和剪辑需要相应平台、账号授权及可用功能。技能包不附平台插件、账号、积分、私人参考照或完整 MP4。
+写剧本不需要 LibTV。制图要有可用的图像工具。生成视频需要相应平台和账号授权。剪已有素材时，可按授权使用本地或已连接的剪辑工具。技能包不附平台插件、账号、积分、私人参考照或完整 MP4。
 
 ## 跟着五套穿搭做一遍
 
@@ -97,11 +103,23 @@
 
 本片在片段副本上预先合成了帘边遮挡和字幕，再用 LibTV 合剪、混音和导出。已嵌入的字无法靠替换 SRT 修改。历史制作未验证导演工作台的机位锁定。新项目会单独检查。若指定「只用 LibTV」，只使用平台实际提供的剪辑功能。
 
+## 案例二 · 《一周五种我》
+
+[![周四三个镜头，从听说他带朋友来，到手袋换边，再到迈步离开](media/week-thursday.jpg)](examples/five-days.md)
+
+*周四的第 460、510、548 帧，帧号从全片开头算起。她想显得不在意，换手拎包的动作却泄露了心思。*
+
+> 用 $libtv-outfit-writer 只剪这条现成的 30 秒穿搭片，保留配乐。每天先看整套，再切近看一个小动作，最后回到较宽的画面，给她一句心里话。先让人看懂手上在忙什么，再出字。
+
+19.958 秒切近，20.208 秒才出「那就——」，21.875 秒回到她走路的画面，落下「赢得毫不费力」。试着把字幕挪晚一点，下一镜仍能踩在原来的节拍上。
+
+[完整后期教程](examples/five-days.md) · [看 30 秒成片](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/showcase/five-days/five-days.mp4) · [15 镜对照图](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/showcase/five-days/all-shots.jpg) · [中文 SRT](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/showcase/five-days/five-days.zh.srt) · [试跑计时表](examples/five-days.md#timing)
+
 ## 换成自己的素材
 
 > 换成通勤主题。保留左帘进出，镜前停留改成赶时间看表。第一套让袖口滑回手腕，第二套让包带带出翻领。只给我两套的分镜。
 
-如果只想试剪辑表，直接说「用 $libtv-outfit-writer 试跑自带样例，给我看四个切点和字幕」。也可以在技能文件夹中用 Python 3.9 或更高版本运行，无需安装额外依赖。
+如果只想试剪辑表，直接说「用 $libtv-outfit-writer 试跑《见到他之前》的样例，给我看四个切点和字幕」。也可以在技能文件夹中用 Python 3.9 或更高版本运行，无需安装额外依赖。
 
 ```sh
 python3 scripts/timeline.py examples/before-we-meet.json --out review-01

@@ -1,0 +1,20 @@
+{
+  "fps": "24",
+  "looks": [
+    {"id": "01A", "name": "Mon · Adjusting the cap", "frames": 34, "cues": [[0, 34, "Monday. Seeing him tonight."]]},
+    {"id": "01B", "name": "Mon · Touching the lapel", "frames": 57, "cues": [[13, 57, "Let’s go for the knockout."]]},
+    {"id": "01C", "name": "Mon · Striding forward", "frames": 52, "cues": [[0, 52, "First, own the room."]]},
+    {"id": "02A", "name": "Tue · Cape and chain bag", "frames": 40, "cues": [[0, 40, "Tuesday. Too sharp yesterday."]]},
+    {"id": "02B", "name": "Tue · Smoothing the collar", "frames": 57, "cues": [[1, 57, "A little softer today…"]]},
+    {"id": "02C", "name": "Tue · Walking away with a smile", "frames": 46, "cues": [[0, 46, "He won’t see that coming."]]},
+    {"id": "03A", "name": "Wed · Plaid mini", "frames": 34, "cues": [[0, 34, "Wednesday. Done guessing."]]},
+    {"id": "03B", "name": "Wed · Looking up", "frames": 68, "cues": [[3, 68, "Something comfy."]]},
+    {"id": "03C", "name": "Wed · A longer stride", "frames": 46, "cues": [[0, 46, "Just be myself."]]},
+    {"id": "04A", "name": "Thu · White puffer", "frames": 45, "cues": [[0, 45, "Thursday. He’s bringing friends?"]]},
+    {"id": "04B", "name": "Thu · Switching the bag", "frames": 46, "cues": [[6, 46, "Well then…"]]},
+    {"id": "04C", "name": "Thu · Stepping forward", "frames": 45, "cues": [[0, 45, "I’ll make it look easy."]]},
+    {"id": "05A", "name": "Fri · Holding the compact", "frames": 34, "cues": [[0, 34, "Friday. I’m done pretending."]]},
+    {"id": "05B", "name": "Fri · Lowering the compact", "frames": 66, "cues": [[12, 66, "When I’m just me,"]]},
+    {"id": "05C", "name": "Fri · Leaving with a smile", "frames": 50, "cues": [[0, 50, "that’s when I look my best."]]}
+  ]
+}

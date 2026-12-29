@@ -52,8 +52,9 @@ metadata:
 ## 复用示例
 
 - [一件焦糖开衫的三种拍法](examples/cardigan.md) · [English example](examples/cardigan.en.md)
-- [五段选片与字幕计时样例](examples/before-we-meet.json) · [中英文说明](README.md)
+- [《见到他之前》从照片到五套成片](README.md) · [五段选片与字幕计时样例](examples/before-we-meet.json)
+- [《一周五种我》已有视频的 15 镜剪辑与字幕](examples/five-days.md) · [English guide](examples/five-days.en.md) · [中文计时样例](examples/five-days.json) · [English timing example](examples/five-days.en.json)
 
-用户说“试跑自带样例”时，按[剪辑说明](references/editing.md)用随包脚本在用户工作区生成剪辑表与 SRT。不需要连接账号或上传素材。只有计时数据时不承诺输出视频。
+用户要试跑自带样例时，点名《一周五种我》就用对应语言的 15 镜样例，分开计算镜头切点与字幕入点。未指定案例时沿用《见到他之前》的五段样例。按[剪辑说明](references/editing.md)用随包脚本在用户工作区生成剪辑表与 SRT。不需要连接账号或上传素材。只有计时数据时不承诺输出视频。
 
 For English requests, respond in English and follow the same workflow. Select the stage and the subject first. For a private mirror check, film the person directly from a separate third-person camera beside an off-screen mirror. Verify any camera lock through the connected platform before claiming it. Check the live quote and authorization before paid work. The [English guide](README.en.md) includes a local timing exercise.

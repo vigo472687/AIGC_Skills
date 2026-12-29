@@ -29,6 +29,8 @@ A girl smiles goodbye while holding back tears. How does her gaze change when a 
 
 ### 03 · Outfit Film Director · `libtv-outfit-writer`
 
+**A · Before We Meet · From photos to a film**
+
 [<img src="libtv-outfit-writer/media/five-looks.jpg" width="920" alt="Five looks from Before We Meet, with a bow, a denim jacket and a silver chain shaping the story">](libtv-outfit-writer/README.en.md#film)
 
 *Five frames from the AI film Before We Meet. In the second, she notices her cardigan almost covers the bow behind her left ear.*
@@ -36,6 +38,16 @@ A girl smiles goodbye while holding back tears. How does her gaze change when a 
 She lets go of the collar. “I’ll sit on his right, then.” Turn a detail in an outfit photo into a gesture that gives away a thought. For the whole look, keep her face and shoes in frame. For a product shot, watch the knit settle on her arm. A curtain connects five looks into one date-night story.
 
 [Illustrated guide](libtv-outfit-writer/README.en.md) · [Watch the film](libtv-outfit-writer/README.en.md#film) · [One cardigan, three ways to film it](libtv-outfit-writer/examples/cardigan.en.md) · [Download skill](downloads/libtv-outfit-writer.zip)
+
+**B · Five Days, Five Looks · Editing an existing film**
+
+[<img src="libtv-outfit-writer/media/week-looks.jpg" width="920" alt="Five Days, Five Looks, from a belted camel coat on Monday to a blush skirt on Friday">](libtv-outfit-writer/examples/five-days.en.md#film)
+
+*Monday to Friday in the 30-second cut. Each day plays out in three shots. Watch the bag change hands on Thursday.*
+
+How do you show someone trying to look effortless? Cut closer while she adjusts her bag, give the gesture six frames, then let “Well then…” appear. See how 15 shots and 15 captions fit the existing soundtrack.
+
+[Editing guide](libtv-outfit-writer/examples/five-days.en.md) · [Watch the 30-second film](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/showcase/five-days/five-days.mp4) · [All 15 shots](showcase/five-days/all-shots.jpg) · [English subtitles](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/showcase/five-days/five-days.en.srt) · [Both examples in one ZIP](downloads/libtv-outfit-writer.zip)
 
 ## New to skills?
 

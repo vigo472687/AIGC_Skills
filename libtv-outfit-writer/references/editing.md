@@ -60,3 +60,14 @@ python3 scripts/timeline.py examples/before-we-meet.json --out review-01
 复制 [JSON 样例](../examples/before-we-meet.json) 再改。`fps` 是统一时间线帧率，整数或字符串如 `"30000/1001"`。`looks` 按播放顺序，每段有唯一字符串 `id`、可选 `name`、正整数 `frames` 和可选 `cues`。每条字幕写 `[本段起始帧, 本段结束帧, "文字"]`，从零开始，结束帧不计，可用 `\n` 换行。按时间排序，单轨不重叠。修改段长时同时检查本段字幕是否越界，后段会自动顺移。
 
 脚本假设相邻视频首尾相接、统一帧率。叠化、混合帧率或变速先按最终时间线折算。示例 769 帧，终点 00:00:32,042，13 条文字，含片头与内心话，省略装饰字和 Look 编号。SRT 只记录主要文字的显示区间，不包含逐字延迟、字形、位置或动效。
+
+## 《一周五种我》的 15 镜样例
+
+用户有现成视频和内心旁白时，可参照[这次剪辑](../examples/five-days.md)。根据素材决定每段镜数。这个案例每天三镜，先展示整套，再切近看动作，最后走回较宽的画面。问句、停顿和回答可以分别跟在三个动作上。把切镜和出字当成两个时间点，别强求同帧。
+
+```sh
+python3 scripts/timeline.py examples/five-days.json --out review-week-zh
+python3 scripts/timeline.py examples/five-days.en.json --out review-week-en
+```
+
+这里的 `looks` 每一项对应一个镜头，同一天的三镜共用数字编号。两个样例各 15 镜、14 个内部切点、15 条字幕，共 720 帧，24 fps，30 秒。`04B` 从第 479 帧开始，字幕延迟 6 帧，从第 485 帧显示到第 525 帧前。中英文样例用同一时间轴。真实音画同步仍需回放成片核对。

@@ -29,6 +29,8 @@
 
 ### 03 · 情境式穿搭短片导演 · `libtv-outfit-writer`
 
+**案例一 · 《见到他之前》从穿搭照到成片**
+
 [<img src="libtv-outfit-writer/media/five-looks.jpg" width="920" alt="《见到他之前》的五套造型，焦糖开衫、牛仔夹克与银链分别引出她的小心思">](libtv-outfit-writer/README.md#film)
 
 *《见到他之前》· 五套穿搭的 AI 成片抽帧。第二格里，她刚发现开衫领口快挡住左耳后的蝴蝶结。*
@@ -36,6 +38,16 @@
 她松开衣领，心里想「那我坐他右边好啦」。给一张穿搭照，从衣服的细节写出人物的小动作。看整套时留住脸和鞋，拍开衫时就让观众看清它怎么落回肩头。五套衣服从同一幅帘子进出，剪成一段约会前的独白。
 
 [图文教程](libtv-outfit-writer/README.md) · [看完整成片](libtv-outfit-writer/README.md#film) · [一件开衫的三种拍法](libtv-outfit-writer/examples/cardigan.md) · [下载技能](downloads/libtv-outfit-writer.zip)
+
+**案例二 · 《一周五种我》给已有视频重新卡点、加动效字幕**
+
+[<img src="libtv-outfit-writer/media/week-looks.jpg" width="920" alt="《一周五种我》周一到周五的五套造型，从驼色风衣到浅粉长裙">](libtv-outfit-writer/examples/five-days.md#film)
+
+*30 秒动效成片抽帧。每天用三个镜头讲一个小心思。留意周四那只换了边的手袋。*
+
+她想「赢得毫不费力」，却忙着拢领口、换手拎包。提前切近，等 6 帧再让「那就——」出现。看 15 个镜头和 15 句内心话怎样跟着原来的音乐走。
+
+[卡点与字幕教程](libtv-outfit-writer/examples/five-days.md) · [看 30 秒成片](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/showcase/five-days/five-days.mp4) · [15 镜对照图](showcase/five-days/all-shots.jpg) · [中文字幕](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/showcase/five-days/five-days.zh.srt) · [下载双案例技能包](downloads/libtv-outfit-writer.zip)
 
 ## 第一次用 Skill
 
