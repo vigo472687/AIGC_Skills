@@ -27,6 +27,16 @@ A girl smiles goodbye while holding back tears. How does her gaze change when a 
 
 [Image and video guide](visual-prompt-director/README.en.md) · [19-second commute prompt (Chinese)](visual-prompt-director/examples/morning.txt) · [Download skill](downloads/visual-prompt-director.zip)
 
+### 03 · Outfit Film Director · `libtv-outfit-writer`
+
+[<img src="libtv-outfit-writer/media/five-looks.jpg" width="920" alt="Five looks from Before We Meet, with a bow, a denim jacket and a silver chain shaping the story">](libtv-outfit-writer/README.en.md#film)
+
+*Five frames from the AI film Before We Meet. In the second, she notices her cardigan almost covers the bow behind her left ear.*
+
+She lets go of the collar. “I’ll sit on his right, then.” Turn a detail in an outfit photo into a gesture that gives away a thought. For the whole look, keep her face and shoes in frame. For a product shot, watch the knit settle on her arm. A curtain connects five looks into one date-night story.
+
+[Illustrated guide](libtv-outfit-writer/README.en.md) · [Watch the film](libtv-outfit-writer/README.en.md#film) · [One cardigan, three ways to film it](libtv-outfit-writer/examples/cardigan.en.md) · [Download skill](downloads/libtv-outfit-writer.zip)
+
 ## New to skills?
 
 A skill gives an AI assistant a reusable set of instructions. Tell the assistant what you want to make and it will apply those instructions to your material.

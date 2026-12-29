@@ -1,0 +1,110 @@
+# Outfit Film Director · Before We Meet
+
+[中文](README.md) · **English**　｜　[Download the bilingual skill](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/downloads/libtv-outfit-writer.zip) · [Watch the film](#film) · [All projects](https://github.com/vigo472687/AIGC_Skills/blob/main/README.en.md)
+
+**She pulls her cardigan up, then lets it slip right back down. Why?**
+
+The collar almost covers the bow behind her left ear. She tilts her head toward a mirror just out of frame, and an idea comes to her.
+
+> The bow’s on my left. I’ll sit on his right, then.
+
+[![Five frames showing a shearling-collar jacket, caramel cardigan, denim jacket, blue jacket and cream puffer](media/five-looks.jpg)](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/showcase/before-we-meet/before-we-meet.mp4)
+
+*Frames from Before We Meet. Watch her shoulder in the second still and the smile she can’t hide in the third. In the fourth she plans to count to two. By the fifth, she’s forgotten all about it. Click the strip to open the film.*
+
+Start with one outfit photo for a flat lay or a storyboard. Add a model reference and several looks to follow one character through a scene. If you already have footage, go straight to take selection, matching the action and caption timing.
+
+## Try a six-second scene
+
+> Use $libtv-outfit-writer to storyboard a six-second date-night outfit film. She’s wearing a caramel cardigan and wants him to notice the bow behind her left ear. Film her directly from beside an off-screen mirror. She enters and exits behind the left curtain. Just give me the storyboard for now.
+
+[Read the storyboard and video prompt](examples/cardigan.en.md) · [Skill instructions](SKILL.md)
+
+**Install**　[Download the ZIP](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/downloads/libtv-outfit-writer.zip) and keep the extracted `libtv-outfit-writer` folder intact. In Codex, open the workspace containing that folder and ask the assistant to install the skill from it. Start a new conversation and paste the request above. You can also ask for installation from the repository.
+
+> Please install libtv-outfit-writer from <https://github.com/vigo472687/AIGC_Skills/tree/main/libtv-outfit-writer>.
+
+Writing takes no LibTV account. Image creation needs an available image tool. Production and editing need access to the chosen platform and its supported features. The package contains no platform plug-in, account, credits, private reference photos or full-length video. The workflow references are in Chinese. You can work with the assistant in English.
+
+## Follow the five looks
+
+### 01 · Separate the clothes from the person
+
+> Use only my outfit photos. Make one flat lay per look with the outerwear, inner layers, bottoms, bag, shoes and accessories. Flag anything you can’t see. Stop before the try-on.
+
+Work directly from a supplied outfit. When scouting alternatives, review candidates before making images. Keep the same look number on the flat lay and the try-on.
+
+| Image | What it controls |
+| --- | --- |
+| Front, side and back body views | Proportions. Smooth every visible face completely, including facial relief in profile. |
+| Separate face portrait | Identity. Restore clear, complete features in the try-on and the film. |
+| Empty set | The standing mark, curtain, light and background. |
+| Flat lay and optional styling reference | Garment construction, accessories and styling. Leave the reference model’s identity and gaze behind. |
+
+Video usually takes three images, **the empty set, the portrait and the dressed full-body still**. Describe movement and gaze separately. The default setup has no reference video. [Image prompt templates](references/assets.md)
+
+### 02 · Decide what the viewer should be able to see
+
+| Same cardigan | How the performance changes |
+| --- | --- |
+| Six-second outfit check | Show her head to toe. She gathers the knit, lets go, slips her hand into a pocket and turns away smiling. Keep the face, waistband and shoes in view. |
+| Eight-second product study | Establish the length. Cut to a separate head-to-waist view. Wait for the knit to settle on her arm and her hand to clear the edge before returning wide. |
+| One piece, three outfits | Raise a hand at the same spot. Smooth the front for a meeting, lift the bag strap at a gallery and let the shoulder slip before a date. |
+
+[Compare the three storyboards](examples/cardigan.en.md). Only the first draws on a scene in the finished film. The five stages can flow through a single shot. Change the gesture, pause and angle to suit what you want to show.
+
+### 03 · She watches the mirror. We watch her.
+
+![Overhead plan. A red dashed line points to the mirror, while a separate green line shows the camera filming her directly.](media/camera-en.png)
+
+Place a mirror out of shot on the left, in front of her. Put the camera to its right. She checks her shoulder while we see both eyes and the collar. Keep the glass, frame and reflection out of the picture. When she leaves, her foot turns and her eyes move to the path ahead. If a friend calls out, she looks toward the voice. A direct-to-viewer demo can use eye contact.
+
+For every shot, separate the **viewer’s perspective, camera position, gaze target and visible result**. [Directing notes](references/directing.md)
+
+### 04 · Verify the setup and cost before a first take
+
+> Open the director workbench for my project through the LibTV plug-in. Check camera A, then get a live quote for one six-second Seedance 2.0 Standard clip at 480p, 9∶16 with room sound. Three stills only. Wait for approval before submitting.
+
+For a fixed camera, use the chosen platform’s plug-in or API to set, save and read back the camera controls. Report missing controls explicitly. A room image and a written instruction alone cannot verify a lock. If a verified lock is required, resolve any gap before submitting. Check model inputs, permissions and pricing for each job.
+
+Review one take for expression, headroom, shoes, entrances, exits and background drift before continuing. Confirm a paid retake or a price increase separately. [Workbench and production checks](references/production.md)
+
+### 05 · Let the next step carry the cut
+
+![The first look exits left. The room clears and the shoe from the second outfit steps into view.](media/curtain-cut.jpg)
+
+*Export frames 167, 176, 187, 193 and 202, counting from zero. Watch the bottom left. The last shoe clears the curtain before the next pair steps in.*
+
+> Edit only the footage I supplied. Use the approved, slower full-body cut for Look 01 and keep the other four at normal speed. Let moments of hesitation breathe. Keep her face in frame, match the footsteps and animate her inner thoughts.
+
+| Start | Action | Inner caption |
+| --- | --- | --- |
+| 0.000 s | She tries another angle in the brown jacket. | Left? Or right? |
+| 7.875 s | She gathers the cardigan and lets go. | I’ll sit on his right, then. |
+| 13.917 s | The denim jacket slips and she breaks into a smile. | Oops. I smiled first. |
+| 19.958 s | In blue, her eyes turn first. | Count to two, then turn around. |
+| 26.000 s | She touches her silver chain above the cream puffer. | Who remembers to count to two? |
+
+The first look runs 7.875 seconds. Each of the other four six-second clips occupies 145 frames in the finished timeline. Use the measured frame counts. At 120 BPM each beat is half a second. The feet can land on the beat while the smile takes its time. In the fourth and fifth takes, a few glances drift toward the camera. Those moments remain in the chosen edit.
+
+<a id="film"></a>
+
+## Film · Before We Meet
+
+**[▶ Watch or download the full MP4 · 32.04 seconds, about 25 MB](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/showcase/before-we-meet/before-we-meet.mp4)** · [English subtitles](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/showcase/before-we-meet/before-we-meet.en.srt) · [Credits and reuse](https://github.com/vigo472687/AIGC_Skills/blob/main/showcase/before-we-meet/CREDITS.md)
+
+720 × 1280, 24 fps, animated Chinese text, room sound and an original instrumental. ImageGen created the fictional adult character and clothing references. Seedance 2.0 in LibTV generated the clips. The styling and transitions drew on work by Douyin creator 偷蛋小皮. The film illustrates the process. Use your own cleared material for new projects.
+
+Curtain patches and captions were baked into copies of the clips before the final assembly, mix and export in LibTV. An SRT file cannot change that lettering. The original production did not verify a camera lock in the director workbench. Check it separately on new projects. A LibTV-only request stays within the platform’s available editing features.
+
+## Try another story or check the timing locally
+
+> Make it a morning commute. Keep the curtain entrances and exits. Replace the mirror check with a glance at her watch. Let the cuff slide back on the first look and a bag strap lift the lapel on the second. Two storyboards only.
+
+To try the timing tool, ask “Use $libtv-outfit-writer to run the included example and show me the four cuts and captions.” Or run this from the skill folder with Python 3.9 or later. No extra packages are needed.
+
+```sh
+python3 scripts/timeline.py examples/before-we-meet.json --out review-01
+```
+
+Open `cuts.md` and `captions.srt` in the new folder. The sample contains 769 frames and 13 Chinese cues. Copy the [sample JSON](examples/before-we-meet.json) and change the frame counts and captions. Each cue uses local start and end frames followed by the text. Count from zero and exclude the end frame. Later cues shift with the preceding looks. Use a fresh output folder each time. The tool calculates timing only. Video rendering and motion graphics stay in the edit. [Editing reference](references/editing.md)

@@ -27,6 +27,16 @@
 
 [图像与视频教程](visual-prompt-director/README.md) · [19 秒通勤提示词](visual-prompt-director/examples/morning.txt) · [下载技能](downloads/visual-prompt-director.zip)
 
+### 03 · 情境式穿搭短片导演 · `libtv-outfit-writer`
+
+[<img src="libtv-outfit-writer/media/five-looks.jpg" width="920" alt="《见到他之前》的五套造型，焦糖开衫、牛仔夹克与银链分别引出她的小心思">](libtv-outfit-writer/README.md#film)
+
+*《见到他之前》· 五套穿搭的 AI 成片抽帧。第二格里，她刚发现开衫领口快挡住左耳后的蝴蝶结。*
+
+她松开衣领，心里想「那我坐他右边好啦」。给一张穿搭照，从衣服的细节写出人物的小动作。看整套时留住脸和鞋，拍开衫时就让观众看清它怎么落回肩头。五套衣服从同一幅帘子进出，剪成一段约会前的独白。
+
+[图文教程](libtv-outfit-writer/README.md) · [看完整成片](libtv-outfit-writer/README.md#film) · [一件开衫的三种拍法](libtv-outfit-writer/examples/cardigan.md) · [下载技能](downloads/libtv-outfit-writer.zip)
+
 ## 第一次用 Skill
 
 Skill 是一套可以重复使用的任务说明。你告诉 AI 助手想做什么，它就能按这套方法处理你提供的内容。
