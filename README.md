@@ -29,6 +29,10 @@
 
 ### 03 · 情境式穿搭短片导演 · `libtv-outfit-writer`
 
+**V4.2 · 整理一次腰带，要演几秒？** 她伸手、收紧、松开，眼角才有了笑意。先看九列分镜表，再展开每一镜的独立提示词，逐秒安排动作、眼神和声音。
+
+[10 秒风衣与旁白](libtv-outfit-writer/examples/monday.md) · [6 秒镜前表演](libtv-outfit-writer/examples/cardigan.md) · [下载 V4.2](downloads/libtv-outfit-writer.zip)
+
 **案例一 · 《见到他之前》从穿搭照到成片**
 
 [<img src="libtv-outfit-writer/media/five-looks.jpg" width="920" alt="《见到他之前》的五套造型，焦糖开衫、牛仔夹克与银链分别引出她的小心思">](libtv-outfit-writer/README.md#film)

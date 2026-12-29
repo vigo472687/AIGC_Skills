@@ -29,6 +29,10 @@ A girl smiles goodbye while holding back tears. How does her gaze change when a 
 
 ### 03 · Outfit Film Director · `libtv-outfit-writer`
 
+**V4.2 · How long should one gesture take?** She reaches for her belt, tightens it once, then smiles as she lets go. Follow a nine-column shot list into a separate prompt for each shot, with directions for every second of movement, gaze and sound.
+
+[10 seconds with voice-over](libtv-outfit-writer/examples/monday.en.md) · [6 seconds at the mirror](libtv-outfit-writer/examples/cardigan.en.md) · [Download V4.2](downloads/libtv-outfit-writer.zip)
+
 **A · Before We Meet · From photos to a film**
 
 [<img src="libtv-outfit-writer/media/five-looks.jpg" width="920" alt="Five looks from Before We Meet, with a bow, a denim jacket and a silver chain shaping the story">](libtv-outfit-writer/README.en.md#film)

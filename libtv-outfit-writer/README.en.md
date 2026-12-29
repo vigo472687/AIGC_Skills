@@ -1,8 +1,10 @@
-# Outfit Film Director
+# Outfit Film Director · V4.2
 
 [中文](README.md) · **English**　｜　[Download the bilingual skill](https://github.com/vigo472687/AIGC_Skills/raw/refs/heads/main/downloads/libtv-outfit-writer.zip) · [Before We Meet](#film) · [Five Days, Five Looks](examples/five-days.en.md#film) · [All projects](https://github.com/vigo472687/AIGC_Skills/blob/main/README.en.md)
 
 **Start with what you have.** If you have photos, follow *Before We Meet* below, from flat lays to a first take. If you already have a cut, jump to [*Five Days, Five Looks*](examples/five-days.en.md) for a 30-second edit with 15 shots and timed captions.
+
+[Write a shot second by second](#per-second) · [10 seconds with a Mandarin voice-over](examples/monday.en.md) · [6 seconds with room sound](examples/cardigan.en.md)
 
 ## A · Before We Meet
 
@@ -20,7 +22,7 @@ Start with one outfit photo for a flat lay or a storyboard. Add a model referenc
 
 ## Try a six-second scene
 
-> Use $libtv-outfit-writer to storyboard a six-second date-night outfit film. She’s wearing a caramel cardigan and wants him to notice the bow behind her left ear. Film her directly from beside an off-screen mirror. She enters and exits behind the left curtain. Just give me the storyboard for now.
+> Use $libtv-outfit-writer to storyboard a six-second date-night outfit film. She’s wearing a caramel cardigan and wants him to notice the bow behind her left ear. Film her directly from beside an off-screen mirror. She enters and exits behind the left curtain. Give me the nine-column shot list and one prompt with directions for every second. Text only.
 
 [Read the storyboard and video prompt](examples/cardigan.en.md) · [Skill instructions](SKILL.md)
 
@@ -31,6 +33,25 @@ Start with one outfit photo for a flat lay or a storyboard. Add a model referenc
 > Please install libtv-outfit-writer from <https://github.com/vigo472687/AIGC_Skills/tree/main/libtv-outfit-writer>.
 
 Writing takes no LibTV account. Image creation needs an available image tool. Video generation needs access to the chosen platform. Existing footage can be edited with an authorized local or connected editor. The package contains no platform plug-in, account, credits, private reference photos or full-length video. The workflow references are in Chinese. You can work with the assistant in English.
+
+<a id="per-second"></a>
+
+## V4.2 · Give the actor time to finish a gesture
+
+> Use $libtv-outfit-writer to write five eight-second looks. Keep the same entrance and exit. Change the reason she pauses each time. Give me the full script, a nine-column shot list and one self-contained prompt per shot, with directions for every second. No generation.
+
+If each look is one continuous shot, expect five rows, five prompts and 40 one-second intervals. Her hand can take several seconds to reach, tighten and release a belt. The camera keeps rolling across those time marks.
+
+1. **Film brief.** Set the visual style, story and motivation, cast, looks, space, props and cameras. Separate what you saw in a reference from what you want to film now.
+2. **Shot list.** Read across nine columns. Shot, duration, picture, framing, lighting and mood, dialogue or voice-over, sound, camera and the corresponding final prompt.
+3. **One prompt per shot.** Repeat the relevant cast, setting, clothes, reference rules, story position, viewpoint and acting goal. Then give the timing, output constraints and visual style. Copy the whole block for a single take.
+
+Each second specifies **time, picture, gaze and expression, body and fabric, position and orientation, camera, dialogue or voice-over, sound, what to avoid and what to maintain**. Start each shot at zero. A 2.4-second shot has a final 2–2.4 s interval. Keep the original lines intact and read them across second marks without pausing. Check the result against the footage. A written time mark cannot guarantee model timing.
+
+- [Monday’s trench coat](examples/monday.en.md#shot-01) uses 10 seconds. The voice-over starts at second four. She looks into the lens without speaking on camera.
+- [The caramel cardigan](examples/cardigan.en.md#shot-02) uses 6 seconds. She checks her shoulder in the off-screen mirror. The inner thoughts become captions in the edit.
+
+For a revision try “Change only seconds 4–6 of shot 01. Let her eyes soften before her mouth does. Keep the wording and duration. Return the updated row and complete prompt.” For scripts or revisions alone, no account, upload or paid generation is needed. [Full script guidelines in Chinese](references/directing.md#script-output) · [Check a saved script locally](#check-script)
 
 ## Follow the five looks
 
@@ -126,3 +147,16 @@ python3 scripts/timeline.py examples/before-we-meet.json --out review-01
 ```
 
 Open `cuts.md` and `captions.srt` in the new folder. The sample contains 769 frames and 13 Chinese cues. Copy the [sample JSON](examples/before-we-meet.json) and change the frame counts and captions. Each cue uses local start and end frames followed by the text. Count from zero and exclude the end frame. Later cues shift with the preceding looks. Use a fresh output folder each time. The tool calculates timing only. Video rendering and motion graphics stay in the edit. [Editing reference](references/editing.md)
+
+<a id="check-script"></a>
+
+## Check a saved script locally
+
+The optional [storyboard checker](scripts/check_storyboard.py) reads the Markdown layout used in both examples. Run it in the skill folder with Python 3.9 or later. No network access or extra packages are needed.
+
+```sh
+python3 scripts/check_storyboard.py examples/monday.en.md --seconds 10
+python3 scripts/check_storyboard.py examples/cardigan.en.md --seconds 6
+```
+
+Use one nine-column table. In its last column use `Shot 01 in full` or a link with that label to `#shot-01`. Each prompt follows its own `## Shot 01` heading, in table order, inside a fenced text block. If linking, put `<a id="shot-01"></a>` on its own line just above the target heading. Use one labeled field per line. Begin the story position with the shot ID and duration, as in `Shot 01, 10 seconds`. For speech write only the exact words for that second, or `None`. Keep speaker and delivery notes in the character or performance section. The checker compares spoken text, IDs, field order, consecutive second marks and the final partial second. The optional `--seconds` checks the sum before any overlaps. It never writes files. Review gesture continuity, gaze, audio delivery and model limits separately.

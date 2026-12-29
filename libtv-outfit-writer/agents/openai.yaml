@@ -1,4 +1,4 @@
 interface:
   display_name: "情境式穿搭短片导演"
-  short_description: "从穿搭照拆出单品，按整套或单品设计表演、机位、换装与成片字幕"
-  default_prompt: "用 $libtv-outfit-writer 把这张穿搭照写成 6 秒的镜前分镜。第三人称拍她本人，镜子在画外，先给我看文字。"
+  short_description: "从穿搭照写九列分镜与逐秒提示词，安排机位、眼神、动作和声音"
+  default_prompt: "用 $libtv-outfit-writer 把这套穿搭写成 6 秒分镜，给我九列表和逐秒最终提示词。第三人称拍她本人，她看画外镜子。先只写文字。"
